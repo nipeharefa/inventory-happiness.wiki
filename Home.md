@@ -1,1 +1,26 @@
 Welcome to the inventory-happiness wiki!
+
+
+Project ini menggunakan:
+* MongoDB
+* ExpressJS (Backend)
+* ReactJs + Redux
+
+Author :
+
+* Nipe Setiawan Harefa(131110011)
+* Michael ()
+* Steven ()
+
+Fitur:
+* Tambah Barang
+* Edit Barang
+* Hapus Barang
+* Tambah Supplier
+* Hapus Supplier
+* Tambah Transaksi
+* Laporan
+
+
+### Panduan Instalasi dan Penggunaan
+* [Instalasi](https://github.com/nipeharefa/inventory-happiness/wiki/Instalasi-Inventory)
