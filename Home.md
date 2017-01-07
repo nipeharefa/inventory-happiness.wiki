@@ -24,3 +24,4 @@ Fitur:
 
 ### Panduan Instalasi dan Penggunaan
 * [Instalasi](https://github.com/nipeharefa/inventory-happiness/wiki/Instalasi-Inventory)
+* [Penggunaan](https://github.com/nipeharefa/inventory-happiness/wiki/Penggunaan-Inventory)
