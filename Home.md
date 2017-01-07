@@ -9,8 +9,8 @@ Project ini menggunakan:
 Author :
 
 * Nipe Setiawan Harefa(131110011)
-* Michael ()
-* Steven ()
+* Michael (131111718)
+* Steven (131111378)
 
 Fitur:
 * Tambah Barang
